@@ -26,5 +26,5 @@ Adding a third BLE module
 
 ## Resources
 
-[Hackaday.io project page](https://hackaday.io/project/20902-fochica-forgotten-child-in-car-alert)
+[Hackaday.io project page](https://hackaday.io/project/20902-fochica-forgotten-child-in-car-alert)  
 [Disclaimer](https://github.com/fochica/fochica-arduino/blob/master/DISCLAIMER.md)
