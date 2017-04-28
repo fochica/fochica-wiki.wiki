@@ -10,7 +10,7 @@ You can buy an [official Arduino board](https://www.arduino.cc/en/Main/ArduinoBo
 
 You can also get official boards from https://www.adafruit.com/, https://www.sparkfun.com/ or other online stores.
 
-![Arduino Uno](http://fochica.com/wiki/Arduino Uno.jpg)
+![Arduino Uno](http://fochica.com/wiki/Arduino%20Uno.jpg)
 
 ## Buying Uno clones on eBay or similar sites
 
@@ -18,17 +18,17 @@ Arduino boards are open hardware, so their designs are available to everybody. V
 
 Search for "Arduino Uno R3 ATmega328P board". Sort by price.
 
-You might get listings showing price ranges rather than a specific price. This is due to an eBay feature when one listing could be showing different models. Unfortunately, this is often abused by sellers who add a cheap item to a listing so that the listing is shown at an attractive lower price. When you are ordering, be careful to buy an Uno board and not one of the "cheap filler items". I recommend ignoring such "multi-model" listings. For Uno, you might want to specify only listings where the price starts at $3 to filter out spammy listings.
+You might get listings showing price ranges rather than a specific price. This is due to an eBay feature when one listing could be showing different models. Unfortunately, this is often abused by sellers who add a cheap item to a listing so that the listing is shown at an attractive lower price. When you are ordering, be careful to buy an Uno board and not one of the "cheap filler items". For Uno, you might want to specify only listings where the price starts at $3 to filter out spammy listings.
 
 Points to check before ordering:
 
-* Does it come with a USB cable? Which type? Unless you have one available, it might be important to get one. Check that in text, even if the image shows a USB cable.
+* Does it come with a USB cable? Which type? Unless you have one available, it might be important to get one. Check that it is mentioned in the text of the listing, even if the image shows a USB cable.
 * Does it have female headers (black connectors) soldered on already? Some listing might offer a kit and you are expected to solder it. Some listing offer extra male headers and that is ok.
 * Does it have a CH340 chip or a Atmega16U2 chip for USB connectivity? CH340 is cheaper but sometimes it means it won't work out of the box and you need to install an additional driver. This is not a significant reason to not buy a CH340.
 
 Good price for an Uno clone is between $3.9 and $4.5
 
-![Uno clone with USB cable and extra male headers](http://fochica.com/wiki/Uno clone with USB cable and extra male headers.jpg)
+![Uno clone with USB cable and extra male headers](http://fochica.com/wiki/Uno%20clone%20with%20USB%20cable%20and%20extra%20male%20headers.jpg)
 
-![Uno clone with micro USB port](http://fochica.com/wiki/Uno clone with micro USB port.jpg)
+![Uno clone with micro USB port](http://fochica.com/wiki/Uno%20clone%20with%20micro%20USB%20port.jpg)
 

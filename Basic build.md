@@ -1,6 +1,6 @@
 The basic Fochica build supports a maximum of one parent connected at the same time, one child seat with two specific sensors; a capacitive sensor and an on/off sensor at the chest buckle. This is the recommended build to start with, especially for beginners.
 
-This build requires no or minimal change to be used with the [default Fochica Arduino code](https://github.com/fochica/fochica-arduino).
+This build requires no or minimal changes to the [default Fochica Arduino code](https://github.com/fochica/fochica-arduino) that is available on GitHub.
 
 ## Requirements
 
