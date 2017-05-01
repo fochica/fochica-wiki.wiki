@@ -18,7 +18,7 @@ Arduino boards are open hardware, so their designs are available to everybody. V
 
 Search for "Arduino Uno R3 ATmega328P board". Sort by price.
 
-You might get listings showing price ranges rather than a specific price. This is due to an eBay feature when one listing could be showing different models. Unfortunately, this is often abused by sellers who add a cheap item to a listing so that the listing is shown at an attractive lower price. When you are ordering, be careful to buy an Uno board and not one of the "cheap filler items". For Uno, you might want to specify only listings where the price starts at $3 to filter out spammy listings.
+You might get listings showing price ranges rather than a specific price. This is due to an eBay feature where one listing could be showing different models. Unfortunately, this is often abused by sellers who add a cheap item to a listing so that the listing is shown at an attractive lower price. When you are ordering, be careful to buy an Uno board and not one of the "cheap filler items". For Uno, you might want to specify only listings where the price starts at $3 to filter out spammy listings.
 
 Points to check before ordering:
 

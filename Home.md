@@ -2,6 +2,8 @@
 
 Fochica™, Forgotten Child in Car Alert, is a no hassle, low cost and extensible system that helps prevent forgetting children in vehicles. The system is open source and open hardware. This wiki will contain the instructions and guides for building and using a Fochica. If you are new to Fochica or if you are looking for other information, please see the [Fochica website](http://fochica.com).
 
+If you have questions or comments about the contents of this wiki, please open a new [issue](https://github.com/fochica/fochica-wiki/issues) on GitHub.
+
 ## Building a Fochica
 
 Fochica is an extensible system. If you are building your first Fochica or if you are beginner electronics hobbyist it is strongly recommended to start with the "Basic build".
@@ -18,8 +20,9 @@ These builds are relativly easy to do. They are supported by the code base and o
 
 [[Adding a second BLE module]] - so two parents can be connected at the same time to one device  
 [[Adding a second seat]] - if you drive two kids in the same car  
-[[Using the device as a mere reminder|Reminder mode]]
-[[Build with car battery discharge protection]]
+[[Using the device as a mere reminder|Reminder mode]]  
+[[Build with car battery discharge protection]]  
+[[BLE extension cable]] - to increase Bluetooth range and make connection status easily visible
 
 ### Advanced modifications
 
@@ -27,7 +30,8 @@ These builds are relativly easy to do. They are supported by the code base and o
 [[Build with RTC]]
 [[Adding a third BLE module]]  
 [[Adding additional sensors or integrating new type of sensors|Sensors]]  
-[[Adding external triggers in response to alerts or device state|Extending with external circuitry]]
+[[Adding external triggers in response to alerts or device state|Extending with external circuitry]]  
+[[Adding an indicator LED|Indicator LED]] - to visually show the various states of the system
 
 ## Using a Fochica
 

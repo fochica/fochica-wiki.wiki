@@ -26,4 +26,4 @@ This build requires no or minimal changes to the [default Fochica Arduino code](
 Some parts link to a part selection guide for that specific part.
 
 * [[Arduino Uno|Arduino Uno guide]] - can be any working Arduino Uno or a clone
-* TODO
+* [[HM-10 BLE module (or compatible clone)|BLE module guide]] - must have a STATE pin
