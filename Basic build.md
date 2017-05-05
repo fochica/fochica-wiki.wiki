@@ -9,6 +9,8 @@ This build requires no or minimal changes to the [default Fochica Arduino code](
 * Basic Arduino experience. Specifically with the [Uno](https://www.arduino.cc/en/Guide/ArduinoUno). It is assumed you know how to build basic circuits and upload sketches/code. If this is your first Arduino project look at the [getting started guide](https://www.arduino.cc/en/Guide/HomePage).
 * Basic Soldering skills are recommended. Preferably you will solder connections where relevant but you can also twist wires, use connectors, secure stuff with electrical/sticky tape and use a breadboard. Just understand that your connections might be less reliable if you are unable to solder.
 
+If you feel that you lack the skills, perhaps one of your friends loves to build electronics and could help you. You can also seek assitance in your local maker or DIY space.
+
 ### Equipment
 
 * PC with the [Arduino suite](https://www.arduino.cc/) - for programming the Arduino
@@ -23,7 +25,53 @@ This build requires no or minimal changes to the [default Fochica Arduino code](
 
 ### Parts
 
-Some parts link to a part selection guide for that specific part.
+See link on each part for a part selection and shopping guide.
 
 * [[Arduino Uno|Arduino Uno guide]] - can be any working Arduino Uno or a clone
 * [[HM-10 BLE module (or compatible clone)|BLE module guide]] - must have a STATE pin
+* [[Passive buzzer|Passive buzzer guide]] - one that can be driven by an Arduino
+* [[7-25+V to 5V step-down buck converter module|Step-down converter guide]] - preferably one that is efficient at low currents 
+* Breadboard / perfboard / protoboard
+* Resistors
+  * 1kΩ
+  * 10kΩ, a few
+  * 20kΩ, a few
+
+#### Materials
+* Wires
+* Aluminum foil - for the capacitive sensor
+
+#### Optional parts
+
+* [[Logic level converter|BLE-module-guide#logic-conversion]] - if your BLE modules needs one and you choose this method
+* [[NPN transistor|NPN guide]] - if your passive buzzer needs one
+* Chest buckle sensor - if you want a second sensor on the seat for improved reliability
+  * [[Chest buckle|Chest buckle guide]] - if you don't have one or if you don't want to mess with your existing one
+  * [[Magnetic reed switch|Reed switch guide]] - set of reed and magnet, such as ones used for doors or windows
+* [[Power source|Constant power source guide]]
+  * [[Cigarette lighter receptacle/plug|Constant power source guide#cigar-plug]] - if you want to power from the cigar socket
+  * [[Fuse tap|Constant power source guide#fuse-tap]] - if you need to rewire your cigar socket for constant power
+  * [[OBDII plug|Constant power source guide#OBDII-plug]] - if you want to power from the OBDII socket
+* Misc connectors, plugs - whatever you want for your layout
+* Capacitors
+  * between 10µF and 47µF - for improving stability of power supply and wireless modules
+
+## Planning
+
+Before starting to assemble the parts, think where each part will go in the car.
+
+Read the [[power source guide|Constant power source guide]] to understand how you will be powering the device.
+
+Understand and decide on placement of the power cable, the device, sensors, etc.
+
+Measure lengths of the different cables, such as the power cable and sensor cables.
+
+## Building the device and sensors
+
+### Electronics
+
+### Software
+
+### Installing the App and testing
+
+## Installing in the car

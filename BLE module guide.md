@@ -71,7 +71,7 @@ You can perform the conversion using different methods, two simple ones are sugg
 
 #### Voltage divider
 
-You will need two resistors with a 1:2 ratio, where the lower is between 1Ω and 10Ω. For examples a 10Ω and 20Ω will work. Similarly 1Ω+2Ω, 1Ω+2.2Ω, 4.7Ω+10Ω, etc.
+You will need two resistors with a 1:2 ratio, where the lower is between 1kΩ and 10kΩ. For examples a 10kΩ and 20kΩ will work. Similarly 1kΩ+2kΩ, 1kΩ+2.2kΩ, 4.7kΩ+10kΩ, etc.
 
 Connect the higher value resistor to Gnd and the Rx pin of the module.  
 Connect the lower value resistor to the Tx on the Arduino (Pin 9 by default, software serial) and the Rx pin of the module.  
