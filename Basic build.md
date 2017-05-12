@@ -15,7 +15,7 @@ If you feel that you lack the skills, perhaps one of your friends loves to build
 
 * PC with the [Arduino suite](https://www.arduino.cc/) - for programming the Arduino
 * Android smartphone with Bluetooth Low Energy (BLE) - for interfacing with the device
-  * iOS support is in the roadmap, please [sign up for a notification when it is available](Currently free on Google Play)
+  * iOS support is in the roadmap, please [sign up for a notification when it is available](http://fochica.com/sign-up-for-notifications/)
 
 ### Tools
 
@@ -30,7 +30,7 @@ See link on each part for a part selection and shopping guide.
 * [[Arduino Uno|Arduino Uno guide]] - can be any working Arduino Uno or a clone
 * [[HM-10 BLE module (or compatible clone)|BLE module guide]] - must have a STATE pin
 * [[Passive buzzer|Passive buzzer guide]] - one that can be driven by an Arduino
-* [[7-25+V to 5V step-down buck converter module|Step-down converter guide]] - preferably one that is efficient at low currents 
+* [[7-25+V to 5V step-down buck converter module|Step‐down converter guide]] - preferably one that is efficient at low currents 
 * Breadboard / perfboard / protoboard
 * Resistors
   * 1kΩ
@@ -49,14 +49,16 @@ See link on each part for a part selection and shopping guide.
   * [[Chest buckle|Chest buckle guide]] - if you don't have one or if you don't want to mess with your existing one
   * [[Magnetic reed switch|Reed switch guide]] - set of reed and magnet, such as ones used for doors or windows
 * [[Power source|Constant power source guide]]
-  * [[Cigarette lighter receptacle/plug|Constant power source guide#cigar-plug]] - if you want to power from the cigar socket
-  * [[Fuse tap|Constant power source guide#fuse-tap]] - if you need to rewire your cigar socket for constant power
-  * [[OBDII plug|Constant power source guide#OBDII-plug]] - if you want to power from the OBDII socket
+  * [[Cigarette/Cigar lighter plug|Constant power source guide#A-cigar-socket-with-constant-power]] - if you want to power from the cigar socket/receptacle
+  * [[Fuse tap|Fuse tap guide]] - if you need to rewire your cigar socket for constant power
+  * [[OBDII plug|OBD‐II plug guide]] - if you want to power from the OBDII socket
 * Misc connectors, plugs - whatever you want for your layout
 * Capacitors
   * between 10µF and 47µF - for improving stability of power supply and wireless modules
 
 ## Planning
+
+You can consider installation requirements from the start or you can build a device in the "lab" first and then adapt it for car installation. If you are planning to assemble and test the device outside of the car first, skip the power related steps and just power your device via the Arduino USB port. Once satisfied with the operation in the "lab" you can come back to plan the installation in the car.
 
 Before starting to assemble the parts, think where each part will go in the car.
 

@@ -4,17 +4,17 @@ BLE is now commonly supported by smartphones and so it is a natural choice for a
 
 There are many different BLE modules in the market and each has different capabilities and requirements. Thought support for additional modules can be added to Fochica, by default the Fochica code supports modules that are HM-10 compatible. HM-10 is a model of a BLE module that is popular with hobbyists particularly Arduino ones. It simplifies BLE by exposing a single [characteristic](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt) via a serial connection. The HM-10 module is an "open post stamp" board that is meant to be soldered on top of another PCB.
 
-![HM-10 daughter board](http://fochica.com/wiki/HM-10%20daughter%20board.jpg)
+![HM-10 daughter board](http://fochica.com/wiki/HM-10%20daughter%20board.jpg "A daughter board")
 
 This form factor is not popular in the Arduino community where modules typically have a "dupont" style (0.1" / 2.54mm) male/female connectors. Second, the module is 3.3V where typical Arduino boards (Uno specifically) are 5V. As a result, some manufacturers are offering the HM-10 on a breakout board. This exposes the few interesting pins in an easy to use form factor and takes care of the needed voltage conversion.
 
-![HM-10 with breakout board](http://blog.yavilevich.com/wp-content/uploads/2016/12/HM10-front.jpg)
+![HM-10 with breakout board](http://blog.yavilevich.com/wp-content/uploads/2016/12/HM10-front.jpg "HM-10 front")
 
 ## Clones
 
 With time, various manufacturers have been making clones of the HM-10. This means that the daughter board is made by a different company than the original manufacturer (JNHuaMao Technology Company). Comparison (by JNHuaMao) of the original with clones:
 
-![HM-10 comparison with clones](http://fochica.com/wiki/HM-10%20comparison%20with%20clones.jpg)
+![HM-10 comparison with clones](http://fochica.com/wiki/HM-10%20comparison%20with%20clones.jpg "Original HM-10 vs clones")
 
 Note how the original has a crystal in the upper left side of the module. The clones typically don't include such a crystal.
 
@@ -30,9 +30,9 @@ Please note that different modules can have different pin order.
 
 Example of a clone:
 
-![](http://blog.yavilevich.com/wp-content/uploads/2016/12/CC41-front.jpg)
+![CC41 clone front](http://blog.yavilevich.com/wp-content/uploads/2016/12/CC41-front.jpg "CC41 front")
 
-![](http://blog.yavilevich.com/wp-content/uploads/2016/12/CC41-back.jpg)
+![CC41 clone back](http://blog.yavilevich.com/wp-content/uploads/2016/12/CC41-back.jpg "CC41 back")
 
 ## Requirements
 
