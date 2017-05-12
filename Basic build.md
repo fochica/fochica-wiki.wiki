@@ -9,7 +9,7 @@ This build requires no or minimal changes to the [default Fochica Arduino code](
 * Basic Arduino experience. Specifically with the [Uno](https://www.arduino.cc/en/Guide/ArduinoUno). It is assumed you know how to build basic circuits and upload sketches/code. If this is your first Arduino project look at the [getting started guide](https://www.arduino.cc/en/Guide/HomePage).
 * Basic Soldering skills are recommended. Preferably you will solder connections where relevant but you can also twist wires, use connectors, secure stuff with electrical/sticky tape and use a breadboard. Just understand that your connections might be less reliable if you are unable to solder.
 
-If you feel that you lack the skills, perhaps one of your friends loves to build electronics and could help you. You can also seek assitance in your local maker or DIY space.
+If you feel that you lack the skills, perhaps one of your friends loves to build electronics and could help you. You can also seek assistance in your local maker or DIY space.
 
 ### Equipment
 
@@ -49,9 +49,9 @@ See link on each part for a part selection and shopping guide.
   * [[Chest buckle|Chest buckle guide]] - if you don't have one or if you don't want to mess with your existing one
   * [[Magnetic reed switch|Reed switch guide]] - set of reed and magnet, such as ones used for doors or windows
 * [[Power source|Constant power source guide]]
-  * [[Cigarette/Cigar lighter plug|Constant power source guide#A-cigar-socket-with-constant-power]] - if you want to power from the cigar socket/receptacle
+  * [[Cigarette/Cigar lighter plug|Constant power source guide#a-cigar-socket-with-constant-power]] - if you want to power from the cigar socket/receptacle
   * [[Fuse tap|Fuse tap guide]] - if you need to rewire your cigar socket for constant power
-  * [[OBDII plug|OBD‐II plug guide]] - if you want to power from the OBDII socket
+  * [[OBD‐II plug|OBD‐II plug guide]] - if you want to power from the OBD-II socket
 * Misc connectors, plugs - whatever you want for your layout
 * Capacitors
   * between 10µF and 47µF - for improving stability of power supply and wireless modules
@@ -69,6 +69,8 @@ Understand and decide on placement of the power cable, the device, sensors, etc.
 Measure lengths of the different cables, such as the power cable and sensor cables.
 
 ## Building the device and sensors
+
+*Work in progress*
 
 ### Electronics
 
