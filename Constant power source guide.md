@@ -51,7 +51,7 @@ Here are the various methods with their pros and cons from best to worst
 
 ### A cigar socket with constant power
 
-If you are lucky, you will have such a socket in your car. Get a "cigar plug" or disassemble a "car charger" which will provide you with a plug and a [[step down converter|Step‐down converter guide]], though probably not of the best quality. If you have the option, choose a socket that is closer to the device, such as one in the back.
+If you are lucky, you will have such a socket in your car. Get a "car cigarette plug" or disassemble a "car usb charger" which will provide you with a plug and a [[step down converter|Step‐down converter guide]], though probably not of the best quality. If you have the option, choose a socket that is closer to the device, such as one in the back.
 
 ![Cigar plug](http://fochica.com/wiki/power/Cigar%20plug.jpg "A cigar plug, this one has a fuse inside")
 ![Car charger back](http://fochica.com/wiki/power/Car%20charger%20back.jpg "A car charger that can be taken apart and used as a plug")

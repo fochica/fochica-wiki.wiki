@@ -43,18 +43,23 @@ See link on each part for a part selection and shopping guide.
 
 #### Optional parts
 
+* [[Power source|Constant power source guide]] - you will most likely need at least one of these parts
+  * [[Cigarette/Cigar lighter plug|Constant power source guide#a-cigar-socket-with-constant-power]] - if you want to power from the cigar socket/receptacle
+  * [[Fuse tap|Fuse tap guide]] - if you need to rewire your cigar socket for constant power
+  * [[OBD‐II plug|OBD‐II plug guide]] - if you want to power from the OBD-II socket
 * [[Logic level converter|BLE-module-guide#logic-conversion]] - if your BLE modules needs one and you choose this method
 * [[NPN transistor|NPN guide]] - if your passive buzzer needs one
 * Chest buckle sensor - if you want a second sensor on the seat for improved reliability
   * [[Chest buckle|Chest buckle guide]] - if you don't have one or if you don't want to mess with your existing one
   * [[Magnetic reed switch|Reed switch guide]] - set of reed and magnet, such as ones used for doors or windows
-* [[Power source|Constant power source guide]]
-  * [[Cigarette/Cigar lighter plug|Constant power source guide#a-cigar-socket-with-constant-power]] - if you want to power from the cigar socket/receptacle
-  * [[Fuse tap|Fuse tap guide]] - if you need to rewire your cigar socket for constant power
-  * [[OBD‐II plug|OBD‐II plug guide]] - if you want to power from the OBD-II socket
 * Misc connectors, plugs - whatever you want for your layout
 * Capacitors
   * between 10µF and 47µF - for improving stability of power supply and wireless modules
+* [[Discharge protection circuit]] - if you want to prevent a case of dead car battery in a situation where the device discharges the battery while you are on a vacation, for example
+  * P-channel MOSFET, such as IRF9530
+  * N-channel MOSFET, "5V logic level", FQP30N06L
+  * 2 100KΩ resistors
+  * Momentary push-button
 
 ## Planning
 
