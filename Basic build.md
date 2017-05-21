@@ -48,7 +48,7 @@ See link on each part for a part selection and shopping guide.
   * [[Fuse tap|Fuse tap guide]] - if you need to rewire your cigar socket for constant power
   * [[OBD‐II plug|OBD‐II plug guide]] - if you want to power from the OBD-II socket
 * [[Logic level converter|BLE-module-guide#logic-conversion]] - if your BLE modules needs one and you choose this method
-* [[NPN transistor|NPN guide]] - if your passive buzzer needs one
+* [[NPN transistor|Passive buzzer guide#PNP vs NPN transistor]] - if your passive buzzer needs one
 * Chest buckle sensor - if you want a second sensor on the seat for improved reliability
   * [[Chest buckle|Chest buckle guide]] - if you don't have one or if you don't want to mess with your existing one
   * [[Magnetic reed switch|Reed switch guide]] - set of reed and magnet, such as ones used for doors or windows
