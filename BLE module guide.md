@@ -4,7 +4,7 @@ BLE is now commonly supported by smartphones and so it is a natural choice for a
 
 There are many different BLE modules in the market and each has different capabilities and requirements. Thought support for additional modules can be added to Fochica, by default the Fochica code supports modules that are HM-10 compatible. HM-10 is a model of a BLE module that is popular with hobbyists particularly Arduino ones. It simplifies BLE by exposing a single [characteristic](https://learn.adafruit.com/introduction-to-bluetooth-low-energy/gatt) via a serial connection. The HM-10 module is an "open post stamp" board that is meant to be soldered on top of another PCB.
 
-![HM-10 daughter board](http://fochica.com/wiki/HM-10%20daughter%20board.jpg "A daughter board")
+![HM-10 daughter board](http://fochica.com/wiki/ble/HM-10%20daughter%20board.jpg "A daughter board")
 
 This form factor is not popular in the Arduino community where modules typically have a "dupont" style (0.1" / 2.54mm) male/female connectors. Second, the module is 3.3V where typical Arduino boards (Uno specifically) are 5V. As a result, some manufacturers are offering the HM-10 on a breakout board. This exposes the few interesting pins in an easy to use form factor and takes care of the needed voltage conversion.
 
@@ -14,7 +14,7 @@ This form factor is not popular in the Arduino community where modules typically
 
 With time, various manufacturers have been making clones of the HM-10. This means that the daughter board is made by a different company than the original manufacturer (JNHuaMao Technology Company). Comparison (by JNHuaMao) of the original with clones:
 
-![HM-10 comparison with clones](http://fochica.com/wiki/HM-10%20comparison%20with%20clones.jpg "Original HM-10 vs clones")
+![HM-10 comparison with clones](http://fochica.com/wiki/ble/HM-10%20comparison%20with%20clones.jpg "Original HM-10 vs clones")
 
 Note how the original has a crystal in the upper left side of the module. The clones typically don't include such a crystal.
 
@@ -78,7 +78,7 @@ Connect the lower value resistor to the Tx on the Arduino (Pin 9 by default, sof
 Connect Tx on the module to Rx on the Arduino (Pin 8 by default, software serial).  
 Connect STATE on the module to Pin 7 (default) on the Arduino.
 
-![HM-10 connection diagram with a voltage divider](http://fochica.com/wiki/HM-10%20connection%20diagram%20with%20a%20voltage%20divider.png)
+![HM-10 connection diagram with a voltage divider](http://fochica.com/wiki/ble/HM-10%20connection%20diagram%20with%20a%20voltage%20divider.png)
 
 Take a look at [Martyn Currey's article about an analogous HC-05](http://www.martyncurrey.com/hc-05-fs-040-state-pin/) for additional information and code.
 
@@ -86,7 +86,7 @@ Take a look at [Martyn Currey's article about an analogous HC-05](http://www.mar
 
 If you don't have the resistors available, prefer an elegant solution, or want to nail two modules at the same time, you can get a logic level converter module and connect it between the Arduino and the BLE module.
 
-![HM-10 connection diagram with a logic converter](http://fochica.com/wiki/HM-10%20connection%20diagram%20with%20a%20logic%20converter.png)
+![HM-10 connection diagram with a logic converter](http://fochica.com/wiki/ble/HM-10%20connection%20diagram%20with%20a%20logic%20converter.png)
 
 ### Testing and configuring
 

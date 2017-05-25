@@ -10,7 +10,7 @@ You can buy an [official Arduino board](https://www.arduino.cc/en/Main/ArduinoBo
 
 You can also get official boards from https://www.adafruit.com/, https://www.sparkfun.com/ or other online stores.
 
-![Arduino Uno](http://fochica.com/wiki/Arduino%20Uno.jpg)
+![Arduino Uno](http://fochica.com/wiki/arduino%20uno/Arduino%20Uno.jpg)
 
 ## Buying Uno clones on eBay or similar sites
 
@@ -28,7 +28,7 @@ Points to check before ordering:
 
 Good price for an Uno clone is between $3.9 and $4.5
 
-![Uno clone with USB cable and extra male headers](http://fochica.com/wiki/Uno%20clone%20with%20USB%20cable%20and%20extra%20male%20headers.jpg)
+![Uno clone with USB cable and extra male headers](http://fochica.com/wiki/arduino%20uno/Uno%20clone%20with%20USB%20cable%20and%20extra%20male%20headers.jpg)
 
-![Uno clone with micro USB port](http://fochica.com/wiki/Uno%20clone%20with%20micro%20USB%20port.jpg)
+![Uno clone with micro USB port](http://fochica.com/wiki/arduino%20uno/Uno%20clone%20with%20micro%20USB%20port.jpg)
 
