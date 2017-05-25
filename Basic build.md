@@ -79,7 +79,7 @@ Your BLE module wiring may vary depending on what module you have. See [[BLE mod
 
 This schematic shows the use of a reed sensor on the chest buckle. If you have chosen not to implement a chest buckle sensor, ignore this part.
 
-The capacitor labeled "Capacitive Sense Plate" is not an actual capacitor but a piece of aluminum foil. This will later go under the padding of the seat. Experiment with different sizes. A good option is to take a 30 cm by 40 cm sheet and fold it twice for a 4 layer thickness. Place the sheet in some kind of a bag, like a paper sheet protector or similar. Connect the sheet to pin A2 of Arduino through a 10K resistor. Here is an example of how you can wire the "plate".
+The capacitor labeled "Capacitive Sense Plate" is not an actual capacitor but a piece of aluminum foil. This will later go under the padding of the seat. Experiment with different sizes. A good option is to take a 30 cm by 40 cm sheet and fold it twice for a 4 layer thickness. Place the sheet in some kind of a bag, like a paper sheet protector or similar. Connect the sheet to pin A2 of Arduino through a 10K resistor. Here is an example of how you can assemble the "plate".
 
 ![Capacitive sensor](http://fochica.com/wiki/Capacitive%20sensor.jpg "Capacitive sensor")
 
@@ -102,7 +102,7 @@ Monitor the execution via the serial monitor (at 115200 baud) and see that there
 
 #### Installing the Fochica Android app
 
-Install the [Fochica Android app](https://play.google.com/store/apps/details?id=com.aygarage.fochica) on an Android phone with BLE. Run the app. Add your BLE module at: Settings, Devices, Add. The app and the device should connect and the device should beep. Make sure that the main screen of the application now shows sensor state and a "connected" icon. Other phones or applications has to be disconnected from the device prior to any new connection attempts.
+Install the [Fochica Android app](https://play.google.com/store/apps/details?id=com.aygarage.fochica) on an Android phone with BLE. Run the app. Add your BLE module at: Settings, Devices, Add. The app and the device should connect and the device should beep. Make sure that the main screen of the application now shows sensor state and a "connected" icon. Other phones or applications have to be disconnected from the module prior to any new connection attempts.
 
 ![Fochica app](http://fochica.com/wiki/Android%20app.jpg "Fochica Android app")
 
@@ -118,7 +118,7 @@ Move your hand close to the capacitive sensor and then move it away. Observe the
 
 Put the sensors in "empty" state (i.e. reed open and no touching the capacitive sensor) and press the "Calibrate Empty" button in the app. Then put the sensors in "occupied" state and press "Calibrate Occupied". Activate the sensors in various ways and see if the state of the sensors in the app changes accordingly. 
 
-Move in and out of range and verify that the app disconnects and connects to the device correctly. 
+Move in and out of range and verify that the app disconnects and re-connects to the device correctly. 
 
 If you observe any issue or are having compatibility problems, please send us feedback by [opening an issue](https://github.com/fochica/fochica-wiki/issues).
 
@@ -126,11 +126,11 @@ If you observe any issue or are having compatibility problems, please send us fe
 
 Once the device is working in the "lab" we can move to the next stage which is to prepare for in-car installation. The power source in the car is a 12V battery. In this stage we will add a DC-DC voltage converter to the circuit and a voltage divider to sense the car battery's voltage. If you haven't done so yet, please review the [[power source guide|Constant power source guide]].  
 
-Add the components which are new in the following schematic:
+Add the new voltage divider and the plugs as shown in the following schematic:
 
 ![basic build, stage 2](http://fochica.com/wiki/Basic%20Build%20-%20Stage%202.png "Stage 2")
 
-The input of the [[DC-DC converter module|Step‐down converter guide]] and the "12V plug" should connect to the constant power source. The output of the converter has to be connected to the Arduino USB port or to the points marked in the schematic as "5V plug". 
+The input of the [[DC-DC converter module|Step‐down converter guide]] (not shown in the schematic) and the "12V plug" should connect to the constant 12V power source. The output of the converter has to be connected to the Arduino USB port or to the points marked in the schematic as "5V plug". 
 
 Advanced users will also install a [[discharge protection circuit]] at this point in time.
 
@@ -146,8 +146,8 @@ Understand the limitations and decide on placement of the power cable, the devic
 
 If you are going to use a chest buckle sensor, then now is the time to connect the [[magnetic reed switch|Reed switch guide]] to the [[chest buckle|Chest buckle guide]].
 
-Once the components are in the car, run the [[basic tests|#basic tests]] again. Next, re-calibrate the sensors with and without your child and you are ready to go.
+Once the components are installed in the car, run the [[basic tests|Basic build#basic tests]] again. Next, re-calibrate the sensors with and without your child and you are ready to go.
 
 Once you feel comfortable with this build, or if you have special requirements you may want to try one of the more advanced builds. Remember, the system is open and extensible. If you wish to use different sensors or change some of the features, it is possible. 
 
-And don't forget to send us photos of your builds. 
+And don't forget to send us photos of your builds!
