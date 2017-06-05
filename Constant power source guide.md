@@ -56,12 +56,18 @@ If you are lucky, you will have such a socket in your car. Get a "car cigarette 
 ![Cigar plug](http://fochica.com/wiki/power/Cigar%20plug.jpg "A cigar plug, this one has a fuse inside")
 ![Car charger back](http://fochica.com/wiki/power/Car%20charger%20back.jpg "A car charger that can be taken apart and used as a plug")
 
+An assembled cigarette plug with a cable and a DC "barrel" plug on the other side might be a good fit in some cases. Those come with 5.5x2.1mm and 5.5x2.5mm DC male plugs and with straight or curly cables of different lengths. Search for "car cigarette lighter plug cable DC male" to find these.
+
+![Cigar plug with cable](http://fochica.com/wiki/power/Cigar%20plug%20with%20cable%20and%20DC%20plug.jpg "A cigar plug, this one has a cable and a DC plug on the other end")
+
 Pros
+
 * No need for additional modifications
 * Parts are inexpensive
 * Most often there is a convenient access to the socket
 
 Cons
+
 * A cigar socket will be occupied. If you have only one you will not be able to use it to light a cigarette. You could use a splitter to power several devices though.
 
 ### A cigar socket that needs to be modified to constant power
@@ -71,10 +77,12 @@ You can modify your wiring to connect the socket to a constant power line. You c
 Once you have changed the socket to have constant power, continue as in the previous section.
 
 Pros
+
 * Parts are inexpensive
 * Most often there is a convenient access to the socket
 
 Cons
+
 * Some modifications needed by you or a professional
 * A cigar socket will be occupied
 
@@ -83,10 +91,12 @@ Cons
 An [OBD-II socket](https://en.wikipedia.org/wiki/On-board_diagnostics#OBD-II) is a standard 16 pin socket that is common in new cars. It is located near the steering wheel and has a pin for 12V constant power line. You can [[plug to this socket|OBD‐II plug guide]] to get power.
 
 Pros
+
 * Sure source of constant power
 * No modifications to the systems of the car
 
 Cons
+
 * OBD-II plug parts might be hard to find, especially ones for a compact plug
 * A plug sticking out of the OBD-II socket might be inconvenient for the driver
 * Need to plan for wires from the steering wheel area to the back where the child seats are
@@ -98,10 +108,12 @@ More advanced makers or those using the services of an auto electrician could ha
 ![Cigar socket](http://fochica.com/wiki/power/Cigar%20socket.jpg "An example of a cigar socket that can be installed in the vehicle")
 
 Pros
+
 * Flexibility at choosing location of socket
 * Can have a socket and plug type of your choosing (cigar, 2.1 mm barrel, etc)
 
 Cons
+
 * Most complex and costly
 
 ### A USB socket with constant power
@@ -109,12 +121,14 @@ Cons
 Plug the Arduino USB port in the USB socket directly. Optionally, disable 12V sensing in code.
 
 Pros
+
 * You will not need a step-down converter in your build
 * No need for additional modifications
 * Parts are inexpensive
 * Most often there is a convenient access to the socket
 
 Cons
+
 * Discharge-protection and fallback-reminder features will not work.
 * An USB socket will be occupied
 
