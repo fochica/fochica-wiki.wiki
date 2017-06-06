@@ -21,7 +21,7 @@ These builds are relatively easy to do. They are supported by the code base and 
 [[Adding a second BLE module|Second BLE]] - so two parents can be connected at the same time to one device  
 [[Adding a second seat|Second seat]] - if you drive two kids in the same car  
 [[Using the device as a mere reminder|Reminder mode]]  
-[[Adding a car battery discharge protection|Discharge protection circuit]]  
+[[Adding car battery discharge protection|Discharge protection circuit]]  
 [[BLE extension cable]] - to increase Bluetooth range and make connection status easily visible
 
 ### Advanced modifications

@@ -6,7 +6,7 @@ The ProtoShield, unlike a breadboard, allows you to make a robust and permanent 
 
 ## ProtoShield layout
 
-There are several options of ProtoShields with different layouts and of different size. This build uses Arduino Uno and a [proto shield design by Adafruit v.5](https://www.adafruit.com/product/51) of which it is easy to get clones from the far east.
+There are several options of ProtoShields with different layouts and of different sizes. This build uses an Arduino Uno and a [proto shield design v.5 by Adafruit](https://www.adafruit.com/product/51) of which it is easy to get clones from the far east.
 
 ![ProtoShield back](http://fochica.com/wiki/protoshield/shield%20back.jpg "ProtoShield v.5 back")
 
@@ -53,12 +53,13 @@ Additionally you will need:
 
 If you haven't done so already, build the circuit on a breadboard and test it.
 
-If your shield came assembled, de-solder the analog and digital IO female headers and clean the holes/contacts. That would most likely be destructive for the headers. 
+If your shield came assembled, de-solder the analog and digital IO female headers and clean the holes/contacts. The removal would most likely be destructive for the headers. 
 
 If your shield came disassembled, solder the two momentary buttons. 
 
-Solder the components in place as shown in the diagram and photos below. [Fritzing diagram download](http://fochica.com/wiki/protoshield/fochica%20protoshield%20diagram.fzz).  
+Solder the components in place as shown in the diagram and photos below. 
 You can use the "ends" of the resistors and transistor to make connections to other points in the circuit.
+[Fritzing diagram download](http://fochica.com/wiki/protoshield/fochica%20protoshield%20diagram.fzz).
 
 ![Fochica ProtoShield Diagram](http://fochica.com/wiki/protoshield/fochica%20protoshield%20diagram.png "Fochica ProtoShield diagram")
 ![Fochica ProtoShield top](http://fochica.com/wiki/protoshield/fochica%20protoshield%20top.jpg "Fochica ProtoShield top")
@@ -77,6 +78,15 @@ Additional schematics and layouts are in the [[basic build]] or [[BLE module gui
 
 Before connecting the other modules and the Arduino to the shield, plug in the DC converter module. Mind the orientation of the DC module. This build assumes "in" is on the left and "positive" is on top (relative to the photo). Test that there is proper voltage at the 5V pin.  
 Important: You will have to press the button on the right (not the reset button) to turn on the device due to the logic of the discharge protection circuit. Just connecting to power will not start the shield. At a later stage, once started manually, the software will put HIGH on D10 and this will keep the circuit running, so you will be able to let go of the button.
+
+To enable code support for discharge protection, a second BLE module and a second seat add the following code changes in the "overrides" section of the main ino file. A preferred way to do this would be to create a *main-flags-override-1.h* file and include it.
+
+```c
+#define SEATS 2
+#define SENSORS 4
+#define BLE_MODULES 2
+#define USE_DISCHARGE_PROTECTION
+``` 
 
 If power is working correctly, attach the buzzer, BLE module or modules and the capacitive or reed sensors. If you are using only one BLE module, install it in the left location. Note that the STATE pins go "in the middle" and the EN pins are "in the air".
 
