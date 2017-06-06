@@ -10,24 +10,25 @@ Fochica is an extensible system. If you are building your first Fochica or if yo
 
 ### Basic build
 
-[[This build|Basic build]] supports one child seat, a maximum of one parent connected at the same time and two specific sensors; a capacitive sensor and an on/off sensor at the chest buckle. You can choose to not build/use one of the sensors.
+[[The basic build|Basic build]] supports one child seat, a maximum of one parent connected at the same time and two specific sensors; a capacitive sensor and an on/off sensor at the chest buckle. You can choose to not build/use one of the sensors.
 
 Alternative: this [Fochica instructable](https://www.instructables.com/id/Fochica-Forgotten-Child-in-Car-Alert/) provides good, high level instructions for building a simple Fochica device.
 
 ### Intermediate builds
 
-These builds are relativly easy to do. They are supported by the code base and only need minimal changes to enable them.
+These builds are relatively easy to do. They are supported by the code base and only need minimal changes to enable them.
 
-[[Adding a second BLE module]] - so two parents can be connected at the same time to one device  
-[[Adding a second seat]] - if you drive two kids in the same car  
+[[Adding a second BLE module|Second BLE]] - so two parents can be connected at the same time to one device  
+[[Adding a second seat|Second seat]] - if you drive two kids in the same car  
 [[Using the device as a mere reminder|Reminder mode]]  
-[[Build with car battery discharge protection]]  
+[[Adding a car battery discharge protection|Discharge protection circuit]]  
 [[BLE extension cable]] - to increase Bluetooth range and make connection status easily visible
 
 ### Advanced modifications
 
+[[ProtoShield build]] - A Fochica shield on an "off the shelf" PCB  
 [[Using an Arduino Mega|Arduino Mega]] - Allows for SD card, hardware serial, additional sensors, etc  
-[[Build with RTC]]
+[[Build with real-time clock (RTC)]]  
 [[Adding a third BLE module]]  
 [[Adding additional sensors or integrating new type of sensors|Sensors]]  
 [[Adding external triggers in response to alerts or device state|Extending with external circuitry]]  

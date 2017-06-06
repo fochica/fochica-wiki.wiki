@@ -57,7 +57,7 @@ See link on each part for a part selection and shopping guide.
   * between 10µF and 47µF - for improving stability of power supply and wireless modules
 * For a [[Discharge protection circuit]] - if you want to prevent a case of dead car battery in a situation where the device discharges the battery while you are on a vacation, for example
   * P-channel MOSFET, such as IRF9530
-  * N-channel MOSFET, "5V logic level", FQP30N06L
+  * N-channel MOSFET, "5V logic level", such as FQP30N06L
   * 2 100KΩ resistors
   * Momentary push-button
 

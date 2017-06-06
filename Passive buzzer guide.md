@@ -53,7 +53,7 @@ in the main Fochica Arduino file. You can declare it in a persistent-like manner
 
 Failing to identify and declare your PNP correctly will result in higher power consumption and could drain your battery faster.
 
-To identify the transistor look at the marking on it and search for the matching datasheet online. For example, marking "J3Y" is an SMD S8050 NPN transistor. Marking "2TY" is an SND S8550 PNP transistor.
+To identify the transistor look at the marking on it and search for the matching datasheet online. For example, marking "J3Y" is an SMT S8050 NPN transistor. Marking "2TY" is an SMT S8550 PNP transistor.
 
 If you are looking at an existing module, you can also determine the type based on the way the circuit is wired. An NPN is wired on the "low side", between the buzzer and ground. An PNP is wired o the "high side", between the buzzer and Vcc.
 
@@ -73,3 +73,5 @@ Diagrams:
 
 ![Breadboard](http://fochica.com/wiki/buzzer/Breadboard.png "Layout on breadboard of passive buzzer with a transistor, two options")
 ![Schematic](http://fochica.com/wiki/buzzer/Schematic.png "Schematic of passive buzzer with a transistor, two options")
+
+Once wired, cause the device to make a tone. One way to do that is to restart the device, causing a start tune. If there is no tone check your wiring. If the buzzer is "too loud" or if the sound is distorted, try putting a 100Ω or a 200Ω resistor in series with the buzzer to reduce the current.
