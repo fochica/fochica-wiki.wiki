@@ -79,7 +79,7 @@ Additional schematics and layouts are in the [[basic build]] or [[BLE module gui
 Before connecting the other modules and the Arduino to the shield, plug in the DC converter module. Mind the orientation of the DC module. This build assumes "in" is on the left and "positive" is on top (relative to the photo). Test that there is proper voltage at the 5V pin.  
 Important: You will have to press the button on the right (not the reset button) to turn on the device due to the logic of the discharge protection circuit. Just connecting to power will not start the shield. At a later stage, once started manually, the software will put HIGH on D10 and this will keep the circuit running, so you will be able to let go of the button.
 
-To enable code support for discharge protection, a second BLE module and a second seat add the following code changes in the "overrides" section of the main ino file. A preferred way to do this would be to create a *main-flags-override-1.h* file and include it.
+To enable code support for discharge protection, a second BLE module and a second seat add the following code changes in the "overrides" section of the main ino file. A preferred way to do this would be to create a *main-flags-override-1.h* file and to uncomment the line that includes it.
 
 ```c
 #define SEATS 2
