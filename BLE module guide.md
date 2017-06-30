@@ -92,6 +92,8 @@ If you don't have the resistors available, prefer an elegant solution, or want t
 
 Once you have assembled the circuit as described above, power up the Arduino. The LED on the BLE module should be blinking (or if you have made a special configuration, off). If the LED is constantly on, identify the devices that are connected to the module and disable them. This may require exiting any paired Fochica applications or disconnecting from the nRF application, etc.
 
+Newer Android version (from about 7) might require you to pair a BLE device for it to function properly with your phone. As a general rule, if you phone lists BLE devices in the Settings->Network->Bluetooth page then you should try to make a pairing while specifying the PIN of the module. The change is not well documented and can vary between different phone OEMs, it is best to experiment and see what works best for you, with pairing or without pairing.  
+
 Install the [nRF Connect app](https://play.google.com/store/apps/details?id=no.nordicsemi.android.mcp) on your phone and scan for BLE devices. If you can't identify the module, power down the Arduino and find the module through elimination.
 
 Connect to the BLE module in the nRF app. The LED on the module should become constantly on. Close the tab to disconnect from the module.
