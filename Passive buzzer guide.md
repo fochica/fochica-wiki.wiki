@@ -8,21 +8,29 @@ A passive buzzer (AKA magnetic transducer) can make different tones, but the dev
 
 A passive buzzer is required for a Fochica build. The passive variant was selected because it allows to communicate a wider set of events through a variety of tones.   
 
-## Controlling the buzzer by Arduino (driving the buzzer)
+## Controlling the buzzer by Arduino (AKA driving the buzzer)
 
-An Arduino can generate an oscillating signal as required by a passive buzzer. The signal can be emitted at one of the digital pins. However, an Arduino can only provide up to about 40mA of current on its pins. Because some buzzers can consume more than 40mA and because we would like our buzzer to be loud, we will want to operate our buzzer at higher currents than Arduino's max. For this purpose we will use a transistor. The signal from Arduino will connect to the base of the transistor through a resistor and will open/close it to allow higher current flow from the power source to power the buzzer.
+An Arduino can generate an oscillating signal as required by a passive buzzer. The signal can be emitted at one of the digital pins. However, an Arduino can only provide up to about 40mA of current on each of its pins. For this reason we need to limit the current through the buzzer so not to over-load the micro-controller. A typical 16Ω buzzer can be driven directly from an IO pin by using a 200Ω to 400Ω series resistor. This will translate to an average current of about 5-10mA and peak of 10-20mA (which is less than 40mA).
 
-You can risk it and drive your buzzer directly from an Arduino pin, but your Arduino pin might become damaged or your buzzer might not work at full volume. Decide on your own. You can always use a DMM to measure how much current your buzzer takes when it is driven through a transistor and compare it to Arduino's max current.
+Using a high value resistor will reduce the current but will also reduce the volume of the sound. You should match the resistor to the required volume and your specific buzzer. You can even use a pot or a rheostat if desired. If you require a louder sound, or if your buzzer requires higher currents than an Arduino can safely supply you can add a transistor to the circuit. You can always use a DMM to measure how much current your buzzer takes when it is driven through a transistor and compare it to Arduino's max current. When doing the calculations, mind that for the oscillating signal, the measured average current will be half of the actual peak current. 
 
-Popular buzzers are usually 16Ω and usually take about 100mA when making a sound. A transistor that can drive 0.5A will be sufficient to handle the buzzer. Therefore, the recommended components that will be needed for the sound emitting part of the device are:
+The signal from Arduino will connect to the base of the transistor through a base resistor and will open/close the transistor to allow higher current flow from the power source to power the buzzer. When using a transistor you can use lower value series resistors or you can even try none at all. 
+
+Popular buzzers are usually 16Ω and usually take as much as 100mA when making a sound (without an additional series resistor). A transistor that can drive 0.5A will be sufficient to handle the buzzer. Therefore, the recommended components that will be needed for driving the buzzer at max volume with a transistor are:
 
 * A passive buzzer
 * A transistor capable of 0.5A or more (NPN preferred but PNP can also be used)
 * A 1kΩ resistor for the base of the transistor
+* An optional 50-500Ω series resistor to control volume
+
+For driving the buzzer without a transistor at lower currents/volume, use:
+
+* A passive buzzer
+* A 200-500Ω series resistor to control volume
 
 ## Buying online
 
-You can get just a passive buzzer component and wire it with a transistor and a resistor,  
+You can get just a passive buzzer component and wire it with a transistor and/or a resistor,  
 
 ![Passive buzzer](http://fochica.com/wiki/buzzer/Passive%20buzzer.jpg "Passive buzzer on its own")
 
@@ -37,7 +45,7 @@ When shopping online for the module, search for "passive buzzer module", otherwi
 
 Pay attention to the pins of the module. An example above features a module with the pins sticking only partially from the PCB. This may affect your ability to plug the module directly into a breadboard. Other modules may feature male pins sticking up which might or might not fit the way you are planning to assemble your build.
 
-Mind that a buzzer on a PCB doesn't automatically mean that the module has a transistor! If you don't see the transistor on the photo (a small 3 pin SMD part in the images above) assume that this module is just a bare buzzer on a breakout board. This can be true even if the PCB has 3 pins.
+Mind that a module with a buzzer on a PCB doesn't automatically mean that the module has a transistor! If you don't see the transistor on the photo (a small 3 pin SMD part in the images above) assume that this module is just a bare buzzer on a breakout board. This can be true even if the PCB has 3 pins.
 
 ![KY-006](http://fochica.com/wiki/buzzer/KY-006%20module.jpg "Passive buzzer on a module without a transistor")
 
@@ -57,7 +65,7 @@ To identify the transistor look at the marking on it and search for the matching
 
 If you are looking at an existing module, you can also determine the type based on the way the circuit is wired. An NPN is wired on the "low side", between the buzzer and ground. An PNP is wired o the "high side", between the buzzer and Vcc.
 
-## Wiring
+## Wiring the transistor
 
 NPN - transistor on the low side
 
