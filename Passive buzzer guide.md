@@ -10,9 +10,18 @@ A passive buzzer is required for a Fochica build. The passive variant was select
 
 ## Controlling the buzzer by Arduino (AKA driving the buzzer)
 
-An Arduino can generate an oscillating signal as required by a passive buzzer. The signal can be emitted at one of the digital pins. However, an Arduino can only provide up to about 40mA of current on each of its pins. For this reason we need to limit the current through the buzzer so not to over-load the micro-controller. A typical 16Ω buzzer can be driven directly from an IO pin by using a 200Ω to 400Ω series resistor. This will translate to an average current of about 5-10mA and peak of 10-20mA (which is less than 40mA).
+An Arduino can generate an oscillating signal as required by a passive buzzer. The signal can be emitted at one of the digital pins. However, an Arduino can only provide up to about 40mA of current on each of its pins. For this reason we need to limit the current through the buzzer so not to over-load the micro-controller. A typical 16Ω buzzer can be driven directly from an IO pin by using a 100Ω to 200Ω series resistor. This will translate to an average current of about 10-20mA and peak of 20-40mA (which is less than 40mA).
 
-Using a high value resistor will reduce the current but will also reduce the volume of the sound. You should match the resistor to the required volume and your specific buzzer. You can even use a pot or a rheostat if desired. If you require a louder sound, or if your buzzer requires higher currents than an Arduino can safely supply you can add a transistor to the circuit. You can always use a DMM to measure how much current your buzzer takes when it is driven through a transistor and compare it to Arduino's max current. When doing the calculations, mind that for the oscillating signal, the measured average current will be half of the actual peak current. 
+Using a high value resistor will reduce the current but will also reduce the volume of the sound. If placed in an enclosure, the sound will be quieter. You should match the resistor to the required volume, device and your specific buzzer. You can even use a pot or a rheostat if desired. 
+
+For driving the buzzer at lower currents (<40mA peak), use:
+
+* A passive buzzer
+* A 100-400Ω series resistor to control volume, 200Ω recommended
+
+### Using a transistor
+
+If you require a louder sound, or if your buzzer requires higher currents than an Arduino can safely supply you can add a transistor to the circuit. You can always use a DMM to measure how much current your buzzer takes when it is driven through a transistor and compare it to Arduino's max current. When doing the calculations, mind that for the oscillating signal, the measured average current will be half of the actual peak current. 
 
 The signal from Arduino will connect to the base of the transistor through a base resistor and will open/close the transistor to allow higher current flow from the power source to power the buzzer. When using a transistor you can use lower value series resistors or you can even try none at all. 
 
@@ -22,11 +31,6 @@ Popular buzzers are usually 16Ω and usually take as much as 100mA when making a
 * A transistor capable of 0.5A or more (NPN preferred but PNP can also be used)
 * A 1kΩ resistor for the base of the transistor
 * An optional 50-500Ω series resistor to control volume
-
-For driving the buzzer without a transistor at lower currents/volume, use:
-
-* A passive buzzer
-* A 200-500Ω series resistor to control volume
 
 ## Buying online
 
@@ -53,11 +57,7 @@ Mind that a module with a buzzer on a PCB doesn't automatically mean that the mo
 
 The oscillating signal that is generated for the buzzer changes from high to low at a high frequency. For a sound emitting state, it doesn't matter if you have a PNP or a NPN transistor. The type of the transistor does matter for the no-sound state, which is the state most of the time. Though the buzzer will make no sound if a constant current is flowing through it, it does create a waste of power and heats the buzzer since it functions as a resistor. For a proper build, the Arduino has to emit an idle signal that matches the type of the transistor so that the transistor doesn't conduct on idle. For a NPN transistor the Arduino has to emit LOW at idle and for a PNP transistor it has to emit HIGH.
 
-You have to identify the type of the transistor used in your circuit. NPN is the default, so if you are using a PNP then you have to find and uncomment the line 
-
-    #define BUZZER_PNP
-
-in the main Fochica Arduino file. You can declare it in a persistent-like manner in a *main-flags-override-X.h* file.
+You have to identify the type of the transistor used in your circuit. NPN is the default, so if you are using a PNP then you have to make a customization to your "ConfigVariation". You can edit your configuration or create a copy called "ConfigPrivateVariation". See the "SETTINGS" section of the main Fochica Arduino file. The "ConfigVariation-PrototypeMega1.h" file contains an example of declaring a "getBuzzerOffState" method to support PNP transistors.
 
 Failing to identify and declare your PNP correctly will result in higher power consumption and could drain your battery faster.
 
